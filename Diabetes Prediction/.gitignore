@@ -1,0 +1,14 @@
+    
+backend/node_modules/
+backend/.env
+ 
+frontend/node_modules/
+frontend/build/
+ 
+backend/__pycache__/
+backend/*.pyc
+backend/diabetes_model.pkl  # optional: only if you don't want to push large file
+backend/.env
+ 
+.DS_Store
+Thumbs.db
